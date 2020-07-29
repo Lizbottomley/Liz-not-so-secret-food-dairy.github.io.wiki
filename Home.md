@@ -102,4 +102,9 @@ h3{
  
 </div>
 </div>
+
+<p1> Hi there <br> My name is Liz and this is what I will like to call my not secret food diary because you have found it and it's  a mixture of some very familiar food, but it will have my own spin to make it fun and delicious </p>
+
+
+
 </body>
